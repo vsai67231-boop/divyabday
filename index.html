@@ -1,0 +1,580 @@
+
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>దివ్య మొదటి పుట్టినరోజు 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ font-family:'Noto Sans Telugu',sans-serif;
+ background:#fff7fb;
+ color:#754c63;
+ overflow-x:hidden;
+}
+
+html{scroll-behavior:smooth}
+
+.hero{
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:25px;
+ background:linear-gradient(135deg,#ffe0ed,#fff2df,#eae2ff);
+ position:relative;
+}
+
+.hero-content{max-width:700px;width:100%}
+
+h1{
+ font-family:'Pacifico',cursive;
+ font-size:65px;
+ color:#cf6198;
+ margin:15px;
+}
+
+h2{color:#cf6198}
+
+p{line-height:2.2}
+
+.float{
+ position:absolute;
+ font-size:32px;
+ animation:float 4s infinite ease-in-out;
+}
+
+.f1{top:10%;left:10%}
+.f2{top:15%;right:10%}
+.f3{bottom:12%;left:12%}
+.f4{bottom:10%;right:12%}
+
+@keyframes float{
+ 50%{transform:translateY(-20px) rotate(10deg)}
+}
+
+input,textarea{
+ width:100%;
+ padding:14px;
+ border:1px solid #edc2d7;
+ border-radius:13px;
+ outline:none;
+ font-family:inherit;
+ font-size:15px;
+ margin-top:10px;
+ background:#fffafd;
+}
+
+textarea{resize:vertical;min-height:100px}
+
+button{
+ border:0;
+ background:#d879a6;
+ color:white;
+ padding:13px 28px;
+ border-radius:30px;
+ margin-top:18px;
+ cursor:pointer;
+ font-family:inherit;
+ font-size:15px;
+}
+
+button:hover{background:#bf5f90}
+
+.form-box{
+ background:#ffffffd9;
+ max-width:430px;
+ padding:30px;
+ border-radius:25px;
+ margin:25px auto 0;
+ box-shadow:0 8px 30px #c77d9b22;
+}
+
+label{
+ display:block;
+ text-align:left;
+ margin-top:15px;
+ font-size:14px;
+ color:#a55c83;
+}
+
+#error{color:#c03970;margin-top:10px;font-size:13px}
+
+#website{display:none}
+
+section{
+ padding:70px 20px;
+ text-align:center;
+}
+
+.title{
+ font-size:32px;
+ margin-bottom:25px;
+ color:#cf6198;
+}
+
+.parents{
+ background:linear-gradient(135deg,#fff0f6,#f0eaff);
+}
+
+.box{
+ max-width:760px;
+ margin:auto;
+ padding:35px 25px;
+ background:white;
+ border-radius:25px;
+ box-shadow:0 8px 30px #c77d9b18;
+ line-height:2.4;
+}
+
+.month-grid{
+ max-width:1100px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px;
+}
+
+.month-card{
+ background:white;
+ padding:13px 13px 22px;
+ border-radius:22px;
+ box-shadow:0 8px 25px #c77d9b18;
+}
+
+.month-card img{
+ width:100%;
+ height:260px;
+ object-fit:cover;
+ border-radius:16px;
+}
+
+.month-card h3{
+ color:#cf6198;
+ margin:15px 0 8px;
+}
+
+.month-card p{font-size:14px}
+
+.invitation{
+ background:linear-gradient(135deg,#ffe4ef,#fff1dc,#eee7ff);
+}
+
+.details{
+ line-height:2.5;
+ font-size:17px;
+ margin-top:20px;
+}
+
+.blessings{
+ background:linear-gradient(135deg,#fff0f6,#f0eaff);
+}
+
+.blessing-box{
+ max-width:600px;
+ margin:auto;
+ padding:30px;
+ background:white;
+ border-radius:25px;
+}
+
+#blessingResult{
+ margin-top:20px;
+ color:#bc6090;
+ font-weight:500;
+}
+
+.final{
+ background:linear-gradient(135deg,#f9dce9,#fff0d7,#e8e0ff);
+ padding:90px 20px;
+ text-align:center;
+}
+
+.final h2{
+ font-family:'Pacifico',cursive;
+ font-size:clamp(35px,7vw,55px);
+}
+
+footer{
+ padding:25px;
+ text-align:center;
+ background:white;
+ color:#bd7197;
+}
+
+.reveal{
+ opacity:0;
+ transform:translateY(25px);
+ transition:.8s;
+}
+
+.reveal.show{
+ opacity:1;
+ transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME PAGE -->
+
+<div class="hero" id="welcome">
+
+<span class="float f1">🎀</span>
+<span class="float f2">🧸</span>
+<span class="float f3">🌸</span>
+<span class="float f4">✨</span>
+
+<div class="hero-content">
+
+<div style="font-size:60px">👑</div>
+
+<p>మా ఇంటి మహాలక్ష్మి పుట్టినరోజు వేడుకకు స్వాగతం</p>
+
+<h1>దివ్య</h1>
+
+<h2>మా చిన్నారి యువరాణికి ఒక సంవత్సరం! 💗</h2>
+
+<p style="margin-top:15px">
+మా దివ్య పుట్టినరోజు వేడుకలో<br>
+మీరు కూడా ఒక భాగం కావడం మాకు ఎంతో ఆనందం.
+</p>
+
+<div class="form-box">
+
+<h2>ముందుగా మీ గురించి చెప్పండి 💌</h2>
+
+<label>మీ పేరు</label>
+<input type="text" id="guestName" placeholder="మీ పేరు ఇక్కడ రాయండి">
+
+<label>దివ్యతో మీ బంధం</label>
+<input type="text" id="relationship" placeholder="ఉదా: మేనత్త, మామయ్య, అమ్మమ్మ, స్నేహితులు">
+
+<button onclick="enterWebsite()">సమర్పించండి 💗</button>
+
+<p id="error"></p>
+
+</div>
+</div>
+</div>
+
+
+<!-- MAIN WEBSITE -->
+
+<div id="website">
+
+<section style="background:#fff0f6">
+
+<h2 class="title" id="welcomeGuest"></h2>
+
+<p>
+మా దివ్య జ్ఞాపకాల ప్రపంచంలోకి<br>
+మీకు హృదయపూర్వక స్వాగతం! 🌸
+</p>
+
+<button onclick="document.getElementById('parents').scrollIntoView({behavior:'smooth'})">
+దివ్య కథ తెలుసుకుందాం 💕
+</button>
+
+</section>
+
+
+<!-- PARENTS STORY -->
+
+<section class="parents" id="parents">
+
+<h2 class="title">మా దివ్య గురించి కొన్ని మాటలు ❤️</h2>
+
+<div class="box reveal">
+
+<h2>మా బంగారు తల్లి దివ్య 🎀</h2>
+
+<p>
+మా జీవితాల్లోకి ఈ చిన్నారి అడుగుపెట్టిన రోజు నుంచి
+మా ప్రపంచమే మారిపోయింది.
+
+మొదట్లో మా చేతుల్లో ఒదిగి నిద్రపోయే ఈ బుజ్జి పాప,
+ఇప్పుడు ఇంట్లో అందరినీ తన అల్లరితో ఆడిస్తోంది!
+
+తన బోసి నవ్వుతో అందరినీ నవ్విస్తుంది.
+తన చిన్ని చిన్ని చేతులతో వస్తువులన్నీ పట్టుకోవాలని చూస్తుంది.
+తనకు నచ్చినది దొరకకపోతే ముద్దుగా అలుగుతుంది.
+
+ఎవరైనా పిలిస్తే తన బుజ్జి కళ్లతో వెతుకుతుంది.
+కొత్తవాళ్లను చూస్తే ఆశ్చర్యంగా చూస్తుంది.
+తన ఆటలు, అల్లరి, ముద్దు ముద్దు చేష్టలతో
+ఇంట్లో అందరినీ తన చుట్టూ తిప్పుకుంటుంది!
+
+ఇంకా మాటలు సరిగ్గా రాకపోయినా
+తన బుజ్జి బుజ్జి సైగలతో ఎన్నో కబుర్లు చెబుతుంది.
+
+మా ఇంట్లో ఇప్పుడు నవ్వులకీ, సందడికీ
+మారుపేరు మా దివ్యనే!
+
+ఇదంతా చూస్తున్న మాకు ఒక్కటే అనిపిస్తుంది...
+ఇంత చిన్న జీవితంలో ఇంతటి ఆనందాన్ని
+ఇచ్చిన మా చిన్నారి నిజంగా దేవుడిచ్చిన వరం.
+
+మా దివ్య ఎప్పుడూ ఇలాగే నవ్వుతూ,
+ఆరోగ్యంగా, సంతోషంగా పెరగాలని కోరుకుంటున్నాం.
+
+<strong>
+మీ అందరి ప్రేమ, ఆశీస్సులు మా పాపకు
+ఎప్పుడూ ఉండాలని మనస్ఫూర్తిగా కోరుకుంటున్నాం. ❤️
+</strong>
+</p>
+
+<h2 style="margin-top:20px">ఇట్లు... దివ్య అమ్మా నాన్న 💗</h2>
+
+</div>
+</section>
+
+
+<!-- 12 MONTHS PHOTOS -->
+
+<section id="memories">
+
+<h2 class="title">మా దివ్య 12 నెలల ప్రయాణం 🌷</h2>
+
+<p style="margin-bottom:35px">
+ప్రతి నెల ఒక కొత్త జ్ఞాపకం...<br>
+ప్రతి ఫోటోలో ఒక అందమైన కథ!
+</p>
+
+<div class="month-grid">
+
+<div class="month-card reveal">
+<img src="images/month1.jfif" alt="1">
+<h3>మొదటి నెల 🌸</h3>
+<p>మా జీవితాల్లోకి వచ్చిన తొలి వెలుగు నువ్వే!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month2.jfif" alt="2">
+<h3>రెండవ నెల 🧸</h3>
+<p>నీ బోసి నవ్వే మా మొదటి బహుమతి!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month3.jfif" alt="3">
+<h3>మూడవ నెల 💗</h3>
+<p>నీ ప్రతి చూపులో ఒక కొత్త ఆనందం!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month4.jfif" alt="4">
+<h3>నాలుగవ నెల 🌼</h3>
+<p>నీ నవ్వులతో మా ఇంటికి కొత్త అందం!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month5.jfif" alt="5">
+<h3>ఐదవ నెల 🦋</h3>
+<p>నీ బుజ్జి అల్లరే మాకు ముద్దుల పండుగ!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month6.jfif" alt="6">
+<h3>ఆరవ నెల 🎀</h3>
+<p>ఆరు నెలల ప్రేమ... ఎన్నో మధుర జ్ఞాపకాలు!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month7.jfif" alt="7">
+<h3>ఏడవ నెల 🌈</h3>
+<p>నీ చిన్న ప్రపంచంలో ఎన్నో వింతలు!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month8.jfif" alt="8">
+<h3>ఎనిమిదవ నెల 🌻</h3>
+<p>నీ చిన్ని అడుగుల కోసం మా ఎదురుచూపులు!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month9.jfif" alt="9">
+<h3>తొమ్మిదవ నెల 🧁</h3>
+<p>నీ అల్లరి చూస్తుంటే సమయమే తెలియదు!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month10.jfif" alt="10">
+<h3>పదవ నెల 🐰</h3>
+<p>నీ ప్రతి కొత్త ప్రయత్నం ఒక సంబరమే!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month11.jfif" alt="11">
+<h3>పదకొండవ నెల 🌹</h3>
+<p>మా చిన్నారి పెద్ద పండుగకు సిద్ధమవుతోంది!</p>
+</div>
+
+<div class="month-card reveal">
+<img src="images/month12.jfif" alt="12">
+<h3>పన్నెండవ నెల 🎂</h3>
+<p>ఒక ఏడాది అల్లరి... జీవితాంతం ప్రేమ!</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- INVITATION -->
+
+<section class="invitation">
+
+<div class="box reveal">
+
+<div style="font-size:50px">🎂🎀👑</div>
+
+<h2 class="title">మా దివ్య పుట్టినరోజు ఆహ్వానం</h2>
+
+<p>
+మా చిన్నారి యువరాణి మొదటి పుట్టినరోజు వేడుకకు
+మీ కుటుంబ సభ్యులతో కలిసి విచ్చేసి
+మా ఆనందాన్ని రెట్టింపు చేయాలని
+మనస్ఫూర్తిగా ఆహ్వానిస్తున్నాము.
+</p>
+
+<div class="details">
+📅 తేదీ: జనవరి 1, 2027<br>
+⏰ సమయం: త్వరలో తెలియజేస్తాము<br>
+📍 వేదిక: త్వరలో తెలియజేస్తాము
+</div>
+
+<h2 style="margin-top:20px">మీ రాక కోసం ఎదురుచూస్తూ 💕</h2>
+
+</div>
+</section>
+
+
+<!-- BLESSINGS FORM -->
+
+<section class="blessings">
+
+<h2 class="title">దివ్యకు మీ ఆశీస్సులు అందించండి 💝</h2>
+
+<p style="margin-bottom:25px">
+మా చిన్నారికి మీ మనసులోని మంచి మాటలు,<br>
+ప్రేమతో కూడిన ఆశీస్సులు రాసి పంపించండి.
+</p>
+
+<div class="blessing-box">
+
+<h2>మీ ఆశీస్సులు 💗</h2>
+
+<textarea id="blessingText"
+placeholder="మా దివ్యకు మీ ఆశీస్సులు ఇక్కడ రాయండి..."></textarea>
+
+<button onclick="sendBlessing()">ఆశీస్సులు పంపండి 💌</button>
+
+<p id="blessingResult"></p>
+
+</div>
+
+</section>
+
+
+<!-- FINAL -->
+
+<section class="final">
+
+<div class="reveal">
+
+<div style="font-size:60px">🎂🎈🦋</div>
+
+<h2>పుట్టినరోజు శుభాకాంక్షలు దివ్య!</h2>
+
+<p>
+నీ నవ్వులు ఎప్పుడూ ఇలాగే ఉండాలి.<br>
+నీ జీవితం ఆనందాలతో నిండిపోవాలి.<br>
+నిండు నూరేళ్లు సంతోషంగా జీవించాలి.<br><br>
+
+మా చిట్టి తల్లికి అందరి ఆశీస్సులు కావాలి! 💗
+</p>
+
+<h2 style="font-size:32px;margin-top:25px">
+మా ప్రేమ ఎప్పటికీ నీతోనే! ❤️
+</h2>
+
+</div>
+</section>
+
+<footer>
+ప్రేమతో... దివ్య అమ్మా నాన్న 🎀<br>
+మా ఇంటి మహాలక్ష్మి దివ్య ❤️
+</footer>
+
+</div>
+
+
+<script>
+
+// అతిథి వివరాలు నమోదు
+
+function enterWebsite(){
+
+ const name=document.getElementById("guestName").value.trim();
+ const relation=document.getElementById("relationship").value.trim();
+
+ if(name==="" || relation===""){
+  document.getElementById("error").innerText=
+  "దయచేసి మీ పేరు, దివ్యతో మీ బంధం రెండూ రాయండి 💗";
+  return;
+ }
+
+ document.getElementById("welcome").style.display="none";
+ document.getElementById("website").style.display="block";
+
+ document.getElementById("welcomeGuest").innerText=
+ "స్వాగతం "+name+" గారు! 💗";
+
+ window.scrollTo(0,0);
+
+ document.querySelectorAll('.reveal').forEach(el=>{
+  observer.observe(el);
+ });
+}
+
+
+// Scroll animations
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("show");
+  }
+ });
+},{threshold:0.1});
+
+
+// Blessings
+
+function sendBlessing(){
+
+ const blessing=document.getElementById("blessingText").value.trim();
+
+ if(blessing===""){
+  document.getElementById("blessingResult").innerText=
+  "దయచేసి మీ ఆశీస్సులు రాయండి 💗";
+  return;
+ }
+
+ document.getElementById("blessingResult").innerText=
+ "మీ ప్రేమపూర్వక ఆశీస్సులకు ధన్యవాదాలు! 💕🎀";
+
+ document.getElementById("blessingText").value="";
+}
+
+</script>
+
+</body>
+</html>
